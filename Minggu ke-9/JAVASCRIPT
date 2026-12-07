@@ -1,0 +1,25 @@
+onst tabButtons = document.querySelectorAll(".tab-btn");
+const tabContents = document.querySelectorAll(".tab-content");
+
+tabButtons.forEach(function (button) {
+  button.addEventListener("click", function () {
+    // 1. Sembunyikan SEMUA konten tab dulu
+    tabContents.forEach(function (content) {
+      content.classList.add("hidden");
+    });
+
+    // 2. Hapus style "aktif" dari SEMUA tombol
+    tabButtons.forEach(function (btn) {
+      btn.classList.remove("active", "border-primary", "text-primary");
+      btn.classList.add("text-gray-500");
+    });
+
+    // 3. Tampilkan HANYA konten yang sesuai tombol yang diklik
+    const targetId = "tab-" + button.dataset.tab;
+    document.querySelector("#" + targetId).classList.remove("hidden");
+
+    // 4. Beri style "aktif" HANYA ke tombol yang diklik
+    button.classList.add("active", "border-primary", "text-primary");
+    button.classList.remove("text-gray-500");
+  });
+});

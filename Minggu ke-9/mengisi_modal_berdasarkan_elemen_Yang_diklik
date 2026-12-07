@@ -1,0 +1,23 @@
+const semuaGambarProduk = document.querySelectorAll(".produk-gambar");
+const modal = document.querySelector("#modal-galeri");
+const modalGambar = document.querySelector("#modal-gambar");
+const modalNama = document.querySelector("#modal-nama");
+const modalHarga = document.querySelector("#modal-harga");
+
+semuaGambarProduk.forEach(function (gambar) {
+  gambar.addEventListener("click", function () {
+    // Ambil info dari gambar yang DIKLIK (event.target adalah gambar itu sendiri, atau pakai "gambar" langsung karena kita di dalam forEach)
+    modalGambar.src = gambar.src;
+    modalGambar.alt = gambar.alt;
+    modalNama.textContent = gambar.dataset.nama;
+    modalHarga.textContent = gambar.dataset.harga;
+
+    modal.classList.remove("hidden");
+  });
+});
+
+document
+  .querySelector("#btn-tutup-modal")
+  .addEventListener("click", function () {
+    modal.classList.add("hidden");
+  });

@@ -1,0 +1,69 @@
+<article class="bg-white dark:bg-gray-800 rounded-lg shadow-md p-4">
+  <img
+    src="assets/img/kopi-susu-gula-aren.svg"
+    alt="Kopi susu gula aren"
+    data-nama="Kopi Susu Gula Aren"
+    data-harga="Rp 18.000"
+    class="produk-gambar w-full h-40 object-cover rounded-md mb-3 cursor-pointer transition-transform hover:scale-105"
+  />
+  <h3 class="font-semibold">Kopi Susu Gula Aren</h3>
+  <p>Rp 18.000</p>
+</article>
+
+<div
+  id="modal-galeri"
+  class="hidden fixed inset-0 bg-black/50 flex items-center justify-center z-50 p-4"
+>
+  <div
+    class="bg-white dark:bg-gray-800 rounded-lg shadow-xl max-w-md w-full p-6 relative"
+  >
+    <button
+      id="btn-tutup-modal"
+      aria-label="Tutup"
+      class="absolute top-3 right-3 text-2xl"
+    >
+      &times;
+    </button>
+    <img id="modal-gambar" src="" alt="" class="w-full rounded-lg mb-4" />
+    <h2 id="modal-nama" class="text-xl font-bold mb-1"></h2>
+    <p id="modal-harga" class="text-lg text-primary dark:text-secondary"></p>
+  </div>
+</div>
+
+<div
+  style="
+    border: 2px dashed #94a3b8;
+    border-radius: 8px;
+    padding: 1rem;
+    margin: 1rem 0;
+    background: #f8fafc;
+  "
+>
+  <p><strong>Klik gambar "Es Kopi Kenangan" →</strong></p>
+  <div
+    style="
+      background: rgba(0, 0, 0, 0.5);
+      padding: 1.5rem;
+      border-radius: 8px;
+      display: flex;
+      justify-content: center;
+    "
+  >
+    <div
+      style="
+        background: white;
+        border-radius: 8px;
+        padding: 16px;
+        max-width: 200px;
+      "
+    >
+      <img
+        src="https://kopikenangan.menumakanan.com/img/kopi-kenangan-mantan.png"
+        alt="Es kopi kenangan"
+        style="width: 100%; border-radius: 6px; margin-bottom: 8px"
+      />
+      <h2 style="font-size: 1.1rem; margin: 0 0 4px 0">Es Kopi Kenangan</h2>
+      <p style="color: #6f4e37; margin: 0">Rp 20.000</p>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,22 @@
+const accordionContainer = document.querySelector(".accordion-eksklusif");
+const accordionToggles =
+  accordionContainer.querySelectorAll(".accordion-toggle");
+
+accordionToggles.forEach(function (toggle) {
+  toggle.addEventListener("click", function () {
+    const content = toggle.nextElementSibling;
+    const sedangTerbuka = !content.classList.contains("hidden");
+
+    // 1. Tutup SEMUA item dulu (pola "reset semua" dari Bagian 3)
+    accordionToggles.forEach(function (t) {
+      t.nextElementSibling.classList.add("hidden");
+      t.querySelector(".accordion-icon").textContent = "▼";
+    });
+
+    // 2. Kalau item yang diklik TADINYA tertutup, buka dia (kalau tadinya SUDAH terbuka, biarkan tertutup — efek toggle)
+    if (!sedangTerbuka) {
+      content.classList.remove("hidden");
+      toggle.querySelector(".accordion-icon").textContent = "▲";
+    }
+  });
+});

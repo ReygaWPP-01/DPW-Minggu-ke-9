@@ -1,0 +1,56 @@
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    darkMode: "class", // BARU — ganti dari default 'media' ke 'class'
+    theme: {
+      extend: {
+        colors: { primary: "#6f4e37", secondary: "#c9a876" },
+      },
+    },
+  };
+</script>
+<button id="btn-dark-mode" aria-label="Ganti tema gelap/terang" class="text-xl">
+  🌙
+</button>
+<div
+  style="
+    border: 2px dashed #94a3b8;
+    border-radius: 8px;
+    padding: 1rem;
+    margin: 1rem 0;
+    background: #f8fafc;
+  "
+>
+  <div style="display: flex; gap: 16px">
+    <div
+      style="
+        background: white;
+        color: #1a1a1a;
+        border-radius: 8px;
+        padding: 16px;
+        width: 160px;
+        text-align: center;
+      "
+    >
+      <p style="margin: 0 0 8px 0">🌙</p>
+      <p style="margin: 0; font-size: 0.85rem">
+        Mode Terang (klik untuk gelap)
+      </p>
+    </div>
+    <div
+      style="
+        background: #1f2937;
+        color: #f3f4f6;
+        border-radius: 8px;
+        padding: 16px;
+        width: 160px;
+        text-align: center;
+      "
+    >
+      <p style="margin: 0 0 8px 0">☀️</p>
+      <p style="margin: 0; font-size: 0.85rem">
+        Mode Gelap (klik untuk terang)
+      </p>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,52 @@
+// Function yang bisa dipakai untuk ELEMEN APAPUN yang butuh show/hide
+function toggleElemen(selector) {
+  const elemen = document.querySelector(selector);
+  if (elemen) {
+    elemen.classList.toggle("hidden");
+  }
+}
+
+// Sekarang dipakai ULANG untuk BANYAK komponen berbeda:
+document
+  .querySelector("#btn-buka-modal")
+  .addEventListener("click", function () {
+    toggleElemen("#modal-galeri");
+  });
+
+document
+  .querySelector("#btn-menu-mobile")
+  .addEventListener("click", function () {
+    toggleElemen("#nav-menu");
+  });
+
+function toggleDenganIkon(selectorTombol, selectorTarget, ikonBuka, ikonTutup) {
+  const tombol = document.querySelector(selectorTombol);
+  const target = document.querySelector(selectorTarget);
+
+  tombol.addEventListener("click", function () {
+    target.classList.toggle("hidden");
+    const sedangTerbuka = !target.classList.contains("hidden");
+    tombol.textContent = sedangTerbuka ? ikonTutup : ikonBuka;
+  });
+}
+
+// Dipakai untuk menu mobile:
+toggleDenganIkon("#btn-menu-mobile", "#nav-menu", "☰", "✕");
+
+// Dipakai LAGI untuk dark mode (parameter beda, function SAMA):
+toggleDenganIkon("#btn-dark-mode", "html", "🌙", "☀️");
+
+// ===== KONFIGURASI DASAR =====
+console.log("main.js dimuat");
+
+// ===== KOMPONEN: MODAL =====
+// ...kode modal...
+
+// ===== KOMPONEN: TAB =====
+// ...kode tab...
+
+// ===== KOMPONEN: ACCORDION =====
+// ...kode accordion...
+
+// ===== KOMPONEN: MENU MOBILE & DARK MODE =====
+// ...kode toggle...

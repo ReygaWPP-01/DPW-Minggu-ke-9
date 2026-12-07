@@ -1,0 +1,28 @@
+<!-- Tombol pemicu -->
+<button id="btn-buka-modal" class="bg-primary text-white px-4 py-2 rounded-lg">
+  Lihat Galeri
+</button>
+
+<!-- Modal (taruh di akhir <body>, sebelum <script>) -->
+<div
+  id="modal-galeri"
+  class="hidden fixed inset-0 bg-black/50 flex items-center justify-center z-50 p-4"
+>
+  <div
+    class="bg-white dark:bg-gray-800 rounded-lg shadow-xl max-w-md w-full p-6 relative"
+  >
+    <button
+      id="btn-tutup-modal"
+      aria-label="Tutup"
+      class="absolute top-3 right-3 text-gray-400 hover:text-gray-700 dark:hover:text-white text-2xl leading-none"
+    >
+      &times;
+    </button>
+    <h2 class="text-xl font-bold mb-4">Galeri Produk</h2>
+    <img
+      src="assets/img/kopi-susu-gula-aren.svg"
+      alt="Kopi susu gula aren"
+      class="w-full rounded-lg"
+    />
+  </div>
+</div>

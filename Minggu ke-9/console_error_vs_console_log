@@ -1,0 +1,3 @@
+console.log("Info biasa"); // teks putih/hitam biasa
+console.error("Ada masalah!"); // teks MERAH, menonjol di Console — pakai untuk hal yang benar-benar salah
+console.warn("Perhatian!"); // teks KUNING — pakai untuk peringatan, bukan error fatal

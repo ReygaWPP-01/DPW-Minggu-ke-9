@@ -1,0 +1,26 @@
+const btnBuka = document.querySelector("#btn-buka-modal");
+const btnTutup = document.querySelector("#btn-tutup-modal");
+const modal = document.querySelector("#modal-galeri");
+
+btnBuka.addEventListener("click", function () {
+  modal.classList.remove("hidden");
+});
+
+btnTutup.addEventListener("click", function () {
+  modal.classList.add("hidden");
+});
+
+// Menutup modal dengan klik di luar kotak (overlay)
+modal.addEventListener("click", function (event) {
+  if (event.target === modal) {
+    // cuma tutup kalau yang diklik PERSIS overlay-nya, bukan isi kotak di dalamnya
+    modal.classList.add("hidden");
+  }
+});
+
+// Menutup modal dengan tombol Escape (Aksesibilitas)
+document.addEventListener("keydown", function (event) {
+  if (event.key === "Escape" && !modal.classList.contains("hidden")) {
+    modal.classList.add("hidden");
+  }
+});

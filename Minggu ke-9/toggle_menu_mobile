@@ -1,0 +1,10 @@
+const btnMenu = document.querySelector("#btn-menu-mobile");
+const navMenu = document.querySelector("#nav-menu");
+
+btnMenu.addEventListener("click", function () {
+  navMenu.classList.toggle("hidden");
+
+  const sedangTerbuka = !navMenu.classList.contains("hidden");
+  btnMenu.setAttribute("aria-expanded", sedangTerbuka);
+  btnMenu.textContent = sedangTerbuka ? "✕" : "☰"; // ganti ikon jadi silang saat terbuka
+});

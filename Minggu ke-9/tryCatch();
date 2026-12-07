@@ -1,0 +1,8 @@
+try {
+  const modal = document.querySelector("#modal-galeri");
+  modal.classList.add("hidden"); // kalau modal null, ini akan error
+} catch (error) {
+  console.error("Terjadi masalah dengan modal:", error.message);
+}
+
+console.log("Baris ini TETAP dijalankan walau ada error di atas!");

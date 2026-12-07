@@ -1,0 +1,55 @@
+<div
+  style="
+    border: 2px dashed #94a3b8;
+    border-radius: 8px;
+    padding: 1rem;
+    margin: 1rem 0;
+    background: #f8fafc;
+  "
+>
+  <p><strong>Sebelum diklik (modal tersembunyi):</strong></p>
+  <button
+    type="button"
+    style="
+      background: #6f4e37;
+      color: white;
+      padding: 8px 16px;
+      border: none;
+      border-radius: 8px;
+    "
+  >
+    Lihat Galeri
+  </button>
+  <p style="margin-top: 1rem">
+    <strong>Sesudah diklik (modal terbuka):</strong>
+  </p>
+  <div
+    style="
+      background: rgba(0, 0, 0, 0.5);
+      padding: 2rem;
+      border-radius: 8px;
+      display: flex;
+      justify-content: center;
+    "
+  >
+    <div
+      style="
+        background: white;
+        border-radius: 8px;
+        padding: 20px;
+        max-width: 220px;
+        position: relative;
+      "
+    >
+      <span style="position: absolute; top: 8px; right: 12px; color: #999"
+        >&times;</span
+      >
+      <h2 style="font-size: 1.1rem; margin: 0 0 8px 0">Galeri Produk</h2>
+      <img
+        src="materi/week-09/referensi/assets/img/kopi-susu-gula-aren.svg"
+        alt="Kopi susu gula aren"
+        style="width: 100%; border-radius: 6px"
+      />
+    </div>
+  </div>
+</div>
